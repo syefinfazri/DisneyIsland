@@ -4,7 +4,6 @@ public class DisneyIsland {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        // Input umur dan tinggi
         System.out.print("Masukkan umur anak (tahun): ");
         int umur = input.nextInt();
         System.out.print("Masukkan tinggi anak (cm): ");
@@ -40,3 +39,4 @@ public class DisneyIsland {
         input.close();
     }
 }
+
